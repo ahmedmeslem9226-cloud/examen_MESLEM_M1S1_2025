@@ -1,0 +1,22 @@
+header{
+background-color: #F3C892;
+}
+main{
+    background-color: #FFF8F0;
+}
+div{
+    background-color: #F3C892;
+}
+table{
+    border: #F3C892;
+    background-color: #FFF8F0;
+}
+#col {
+  column-count: 2;
+}
+#wid {
+ column-width: 60%;
+}
+#wid {
+  column-width: 40%;
+}
